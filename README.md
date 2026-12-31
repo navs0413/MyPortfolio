@@ -47,7 +47,7 @@ MyPortfolio/
 
 **Navya Sree**
 
-Computer Science and Design Student  
+Computer Science and Data Science Student  
 Raghu Engineering College
 
 ---
